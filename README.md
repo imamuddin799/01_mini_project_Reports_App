@@ -51,7 +51,7 @@ It provides a **search feature** to filter records by plan name, status, and gen
 git clone https://github.com/imamuddin799/01_mini_project_Reports_App.git
 cd 01_mini_project_Reports_App
 ```
-###2️⃣ Configure Database
+### 2️⃣ Configure Database
 - Create a MySQL database named jrtp
 - Update credentials in application.properties:
 
