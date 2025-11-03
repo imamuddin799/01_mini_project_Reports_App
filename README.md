@@ -60,7 +60,7 @@ spring.datasource.url=jdbc:mysql://localhost:3306/jrtp
 spring.datasource.username=root
 spring.datasource.password=root
 ```
-###3️⃣ Configure Email
+### 3️⃣ Configure Email
 Use your Gmail and app-specific password:
 
 ```properties
@@ -68,21 +68,21 @@ spring.mail.username=your-email@gmail.com
 spring.mail.password=your-app-password
 ```
 
-###4️⃣ Run the App
+### 4️⃣ Run the App
 Use your IDE (STS/IntelliJ) or command line:
 
 ```bash
 mvn spring-boot:run
 ```
 
-###5️⃣ Access the App
+### 5️⃣ Access the App
 Open in your browser:
 
 ```arduino
 http://localhost:8080/
 ```
 
-###📦 Folder Structure
+### 📦 Folder Structure
 
 ```bash
 01_mini_project_Reports_App/
@@ -104,15 +104,15 @@ http://localhost:8080/
 ├── pom.xml
 └── README.md
 ```
-###📧 Email Example
+### 📧 Email Example
 When you click "Send Excel to Email" or "Send PDF to Email",
 the app will automatically attach the generated file and send it to your configured Gmail.
 
-###🧑‍💻 Author
+### 🧑‍💻 Author
 Imamuddin Ansari
 📍 Java Developer | Spring Boot | JSP | MySQL
 
-###⭐ Support
+### ⭐ Support
 If you find this project helpful:
 - 🌟 Star this repository on GitHub
 - 🐛 Open issues or pull requests to contribute
